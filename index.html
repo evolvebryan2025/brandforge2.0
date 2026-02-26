@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BrandForge — Build Your Complete Brand Identity</title>
-  <meta name="description" content="Generate professional brand guidelines, voice framework, and visual identity documents in minutes. Export as PDF, Google Doc, or Markdown.">
+  <title>BrandForge — AI-Powered Brand Identity Builder</title>
+  <meta name="description" content="AI-guided brand identity builder. Answer discovery questions, get professional brand guidelines, voice framework, and visual identity documents generated automatically.">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+  <!-- NAVIGATION -->
   <nav class="nav" id="nav">
     <div class="nav-inner">
       <a href="#hero" class="nav-logo">
@@ -18,19 +18,20 @@
         BrandForge
       </a>
       <div class="nav-links" id="navLinks">
+        <a href="#ai-discovery" class="nav-link">AI Discovery</a>
         <a href="#guidelines" class="nav-link">Guidelines</a>
         <a href="#voice" class="nav-link">Voice</a>
         <a href="#archetype" class="nav-link">Archetype</a>
         <a href="#export" class="nav-link">Export</a>
       </div>
-      <a href="#guidelines" class="nav-cta">Get Started</a>
+      <a href="#ai-discovery" class="nav-cta">Start AI Discovery</a>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
         <span></span><span></span><span></span>
       </button>
     </div>
   </nav>
 
-  <!-- ═══════════════════ HERO SECTION ═══════════════════ -->
+  <!-- HERO SECTION -->
   <section id="hero" class="hero">
     <div class="hero-bg">
       <div class="orb orb-1"></div>
@@ -44,45 +45,42 @@
     <div class="hero-content">
       <div class="hero-badge">
         <span class="badge-dot"></span>
-        Professional Brand System Builder
+        AI-Powered Brand System Builder
       </div>
       <h1 class="hero-title">
         Your Complete Brand Identity
         <br>
-        <span class="hero-accent">Generated in Minutes</span>
+        <span class="hero-accent">Built by AI in Minutes</span>
       </h1>
       <p class="hero-subtitle">
-        Answer guided questions about your brand. Get professional brand guidelines, voice framework, and archetype system documents — ready to export as PDF, Google Doc, or download.
+        Answer a few smart discovery questions. Our AI generates your mission, vision, tagline, brand personality, color palette, archetype, and voice framework — then auto-fills your entire brand document.
       </p>
       <div class="hero-actions">
-        <a href="#guidelines" class="btn btn-primary">
+        <a href="#ai-discovery" class="btn btn-primary">
           <span class="btn-glow"></span>
-          <span class="btn-text">Build Brand Guidelines</span>
+          <span class="btn-text">Start AI Discovery</span>
           <svg class="btn-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none">
             <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </a>
-        <a href="#voice" class="btn btn-secondary">
-          <span class="btn-text">Define Brand Voice</span>
-        </a>
-        <a href="#archetype" class="btn btn-secondary">
-          <span class="btn-text">Discover Archetype</span>
+        <a href="#guidelines" class="btn btn-secondary">
+          <span class="btn-text">Manual Mode</span>
         </a>
       </div>
       <div class="hero-stats">
         <div class="hero-stat">
-          <span class="hero-stat-number">14</span>
-          <span class="hero-stat-label">Guidelines</span>
+          <span class="hero-stat-number">8</span>
+          <span class="hero-stat-label">AI Questions</span>
         </div>
         <div class="hero-stat-divider"></div>
         <div class="hero-stat">
-          <span class="hero-stat-number">13</span>
-          <span class="hero-stat-label">Voice Modules</span>
+          <span class="hero-stat-number">42</span>
+          <span class="hero-stat-label">Fields Auto-Filled</span>
         </div>
         <div class="hero-stat-divider"></div>
         <div class="hero-stat">
-          <span class="hero-stat-number">15</span>
-          <span class="hero-stat-label">Archetype</span>
+          <span class="hero-stat-number">3</span>
+          <span class="hero-stat-label">Documents</span>
         </div>
         <div class="hero-stat-divider"></div>
         <div class="hero-stat">
@@ -99,7 +97,82 @@
     </div>
   </section>
 
-  <!-- ═══════════════════ BRAND GUIDELINES FORM ═══════════════════ -->
+  <!-- AI DISCOVERY SECTION -->
+  <section id="ai-discovery" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">AI /// Brand Discovery</span>
+        <h2 class="section-title">Let AI Build Your Brand Identity</h2>
+        <p class="section-desc">Answer 8 progressive discovery questions. Our AI analyzes your responses and auto-generates your complete brand system — mission, vision, tagline, colors, archetype, voice, and more.</p>
+      </div>
+
+      <div class="ai-chat-container" id="aiChatContainer">
+        <div class="ai-chat-header">
+          <div class="ai-chat-avatar">
+            <span class="ai-pulse"></span>
+            <span class="ai-icon">◆</span>
+          </div>
+          <div class="ai-chat-header-text">
+            <h3>BrandForge AI</h3>
+            <span class="ai-status" id="aiStatus">Ready to discover your brand</span>
+          </div>
+          <div class="ai-chat-header-actions">
+            <button class="btn btn-ghost btn-sm" id="aiResetBtn" title="Start Over">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M1 4v6h6M23 20v-6h-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20.49 9A9 9 0 005.64 5.64L1 10m22 4l-4.64 4.36A9 9 0 013.51 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="ai-chat-body" id="aiChatBody">
+          <!-- Messages will be injected here -->
+        </div>
+
+        <div class="ai-chat-input-area" id="aiInputArea">
+          <div class="ai-input-wrapper">
+            <textarea class="ai-input" id="aiInput" placeholder="Type your answer..." rows="1"></textarea>
+            <button class="ai-send-btn" id="aiSendBtn" title="Send">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="ai-input-hint">Press Enter to send, Shift+Enter for new line</div>
+        </div>
+
+        <!-- AI Generation Results Panel -->
+        <div class="ai-results-panel" id="aiResultsPanel" style="display:none;">
+          <div class="ai-results-header">
+            <h3>Your AI-Generated Brand Identity</h3>
+            <p>Review the results below, then apply them to auto-fill your BrandForge documents.</p>
+          </div>
+          <div class="ai-results-grid" id="aiResultsGrid">
+            <!-- Results cards injected here -->
+          </div>
+          <div class="ai-results-actions">
+            <button class="btn btn-primary" id="aiApplyBtn">
+              <span class="btn-glow"></span>
+              <span class="btn-text">Apply to BrandForge & Auto-Fill All Fields</span>
+              <svg class="btn-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <button class="btn btn-secondary" id="aiRedoBtn">
+              <span class="btn-text">Re-discover</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MANUAL COMPLETION GUIDE (shown after AI apply) -->
+  <section id="manual-guide-section" class="section">
+    <div class="container">
+      <div class="manual-guide" id="manualGuide" style="display:none">
+        <!-- Injected by AI discovery engine -->
+      </div>
+    </div>
+  </section>
+
+  <!-- BRAND GUIDELINES FORM -->
   <section id="guidelines" class="section">
     <div class="container">
       <div class="section-header">
@@ -128,13 +201,13 @@
     </div>
   </section>
 
-  <!-- ═══════════════════ BRAND VOICE FORM ═══════════════════ -->
+  <!-- BRAND VOICE FORM -->
   <section id="voice" class="section">
     <div class="container">
       <div class="section-header">
         <span class="section-label">02 /// Brand Voice & Identity</span>
         <h2 class="section-title">Define How Your Brand Speaks</h2>
-        <p class="section-desc">Craft your brand's voice DNA, tone spectrum, messaging architecture, audience segments, and content templates. This becomes your brand's single source of truth for all communications.</p>
+        <p class="section-desc">Craft your brand's voice DNA, tone spectrum, messaging architecture, audience segments, and content templates.</p>
       </div>
       <div class="wizard" id="voiceWizard">
         <div class="wizard-progress">
@@ -157,13 +230,13 @@
     </div>
   </section>
 
-  <!-- ═══════════════════ BRAND ARCHETYPE FORM ═══════════════════ -->
+  <!-- BRAND ARCHETYPE FORM -->
   <section id="archetype" class="section">
     <div class="container">
       <div class="section-header">
         <span class="section-label">03 /// Brand Archetype</span>
         <h2 class="section-title">Discover Your Brand's Psychological Blueprint</h2>
-        <p class="section-desc">Uncover the archetype that drives how your brand thinks, speaks, and shows up. Define your primary and secondary archetypes, shadow side, personality spectrum, and character profile.</p>
+        <p class="section-desc">Uncover the archetype that drives how your brand thinks, speaks, and shows up.</p>
       </div>
       <div class="wizard" id="archetypeWizard">
         <div class="wizard-progress">
@@ -186,7 +259,7 @@
     </div>
   </section>
 
-  <!-- ═══════════════════ EXPORT SECTION ═══════════════════ -->
+  <!-- EXPORT SECTION -->
   <section id="export" class="section section-export">
     <div class="container">
       <div class="section-header">
@@ -196,7 +269,6 @@
       </div>
 
       <div class="export-grid">
-        <!-- Export Options -->
         <div class="export-card" id="exportPdfCard">
           <div class="export-card-icon">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -251,20 +323,20 @@
           </button>
         </div>
         <div class="preview-content" id="previewContent">
-          <p class="preview-empty">Fill out the forms above to see your brand documents here.</p>
+          <p class="preview-empty">Fill out the forms above — or use AI Discovery — to see your brand documents here.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
       <div class="footer-inner">
         <div class="footer-brand">
           <span class="nav-logo-icon">◆</span> BrandForge
         </div>
-        <p class="footer-text">Professional brand identity builder. Fill in your details, export your documents.</p>
+        <p class="footer-text">AI-powered brand identity builder. Discover, generate, export.</p>
       </div>
     </div>
   </footer>
@@ -277,5 +349,6 @@
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
   <script src="app.js"></script>
+  <script src="ai-discovery.js"></script>
 </body>
 </html>
